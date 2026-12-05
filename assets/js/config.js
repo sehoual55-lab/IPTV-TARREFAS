@@ -11,10 +11,10 @@ window.SITE_CONFIG = {
 
   /* Número de WhatsApp em formato internacional, sem "+" nem espaços.
      Deixe "" para esconder o botão de WhatsApp. */
-  whatsapp: "447412836986",
+  whatsapp: "447412820613",
 
   /* Número como ele aparece escrito no widget. */
-  whatsappExibicao: "+44 7412 836986",
+  whatsappExibicao: "+44 7412 820613",
 
   /* Registro dos pedidos no Google Sheets (opcional).
      Cole aqui a URL /exec do App da Web e repita o mesmo TOKEN do Codigo.gs.

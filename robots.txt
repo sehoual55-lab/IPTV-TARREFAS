@@ -47,4 +47,3 @@ Allow: /
 
 User-agent: CCBot
 Allow: /
-

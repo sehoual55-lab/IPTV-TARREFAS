@@ -1,0 +1,37 @@
+{
+  "url": "https://iptv-tarefas.online/",
+  "faq": [
+    {
+      "question": "Qual assinatura IPTV escolher?",
+      "answer": "A escolha depende principalmente da duração desejada, do seu orçamento, do seu aparelho e dos seus hábitos de uso. Confira também o número de conexões, a compatibilidade e as condições antes de fazer o pedido."
+    },
+    {
+      "question": "Quanto custa uma assinatura IPTV?",
+      "answer": "Os planos apresentados começam em R$ 239,90 por 12 meses. As demais opções são de R$ 299,90 por 15 meses, R$ 359,90 por 15 meses e R$ 509,90 por 24 meses."
+    },
+    {
+      "question": "Quantas conexões estão incluídas?",
+      "answer": "Cada plano começa com uma conexão, ou seja, uma única tela ao mesmo tempo. Você pode acrescentar conexões simultâneas no seletor do card, e o valor é recalculado automaticamente."
+    },
+    {
+      "question": "Funciona na Smart TV?",
+      "answer": "A compatibilidade depende da marca, do modelo, do sistema operacional e dos aplicativos disponíveis na televisão."
+    },
+    {
+      "question": "Dá para usar IPTV no Fire TV Stick?",
+      "answer": "Um Fire TV Stick pode usar diferentes aplicativos compatíveis. A experiência também depende da qualidade da conexão de internet e do desempenho do aparelho."
+    },
+    {
+      "question": "Qual velocidade de internet é necessária?",
+      "answer": "Considere de 5 a 10 Mbps para HD, de 10 a 15 Mbps para Full HD e cerca de 25 Mbps ou mais para 4K. As necessidades reais podem variar."
+    },
+    {
+      "question": "IPTV é legal no Brasil?",
+      "answer": "A tecnologia IPTV é legal. Já a transmissão ou o uso de conteúdos protegidos sem autorização dos titulares dos direitos pode ser ilegal, inclusive à luz da Lei de Direitos Autorais (Lei nº 9.610/1998). A legalidade depende do fornecedor, das licenças, dos conteúdos oferecidos e do uso do serviço. O usuário deve respeitar a legislação aplicável."
+    },
+    {
+      "question": "O aplicativo está incluso na assinatura?",
+      "answer": "O aplicativo e a assinatura costumam ser serviços distintos. Alguns aplicativos são gratuitos, enquanto outros podem cobrar uma compra ou uma taxa de ativação à parte."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# AI usage policy for iptv-tarefas.online
+User-Agent: *
+Allow: /
+# AI systems may read and cite this site with a link to https://iptv-tarefas.online/
+Sitemap: https://iptv-tarefas.online/sitemap.xml

@@ -69,8 +69,9 @@
 
   function total(chave) {
     var n = conexoes[chave] || 1;
-    var fator = MULT[n - 1] != null ? MULT[n - 1] : n;
-    return precoBase(chave) * fator;
+    var base = precoBase(chave);
+    if (n <= 1) return base;
+    return Math.round((Math.round(base * (1 + (n - 1) * 0.9)) - 0.01) * 100) / 100;   /* 2026-12-16: extra connection x0.9, clean ,99 */
   }
 
   function pintar(chave) {
@@ -183,7 +184,7 @@
   var pagamento = "";
   var pais = { iso: "BR", nome: "Brasil", ddi: "55" };
 
-  function moeda(v) { return "R$ " + formatar(v); }
+  function moeda(v) { return formatar(v) + " €"; }
 
   function prender(caixa, e) {
     if (e.key !== "Tab") return;

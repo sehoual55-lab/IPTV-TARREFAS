@@ -39,14 +39,15 @@ window.SITE_CONFIG = {
      (−30 / −35 / −40 / −45 % por conexão adicional). Ajuste se a sua tabela for outra. */
   conexoes: {
     max: 5,
-    multiplicadores: [1.00, 1.70, 2.35, 2.95, 3.50]
+    /* 2026-12-16: pacotes agence-iptv.store — cada conexão extra custa 90 % do preço; total arredondado em ,99 (ver main.js) */
+    fatorExtra: 0.9,
+    multiplicadores: [1.00, 1.90, 2.80, 3.70, 4.60]
   },
 
-  /* Planos — os preços ainda estão zerados: rode _sources/definir_precos.py */
   plans: {
-    bronze:    { name: "Plano Bronze",    price: "R$ 239,90", duration: "12 meses", bonus: false },
-    gold:      { name: "Plano Gold",      price: "R$ 299,90", duration: "15 meses", bonus: true },
-    platinium: { name: "Plano Platinium", price: "R$ 359,90", duration: "15 meses", bonus: true },
-    exclusivo: { name: "Plano Exclusivo", price: "R$ 509,90", duration: "24 meses", bonus: true }
+    bronze:    { name: "Plano Bronze",  price: "39,99 €", duration: "12 meses", bonus: true },
+    gold:      { name: "Plano Ouro",    price: "49,99 €", duration: "15 meses", bonus: true },
+    platinium: { name: "Plano Platina", price: "59,99 €", duration: "15 meses", bonus: true },
+    exclusivo: { name: "Plano Exclusivo", price: "84,99 €", duration: "24 meses", bonus: false }
   }
 };

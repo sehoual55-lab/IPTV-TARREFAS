@@ -37,7 +37,7 @@ Não há formulário no site. O botão **Comprar agora** de cada plano abre o Wh
 com o resumo já preenchido (plano, duração e número de conexões escolhido).
 O link «Contato» do menu e do rodapé abre o mesmo WhatsApp.
 
-`assets/js/config.js` — WhatsApp `447412836986` (+44 7412 836986). String vazia
+`assets/js/config.js` — WhatsApp `16615413954` (+1 661-541-3954). String vazia
 esconde os links de contato. Nenhum campo de cartão existe no site.
 
 ## Conexões simultâneas
@@ -196,8 +196,8 @@ Fecha pelo X, pela tecla Escape ou clicando fora.
 Em `config.js`:
 
 ```js
-whatsapp: "447412836986",                  // número técnico, sem "+" nem espaços
-whatsappExibicao: "+44 7412 836986",       // como aparece escrito no painel
+whatsapp: "16615413954",                  // número técnico, sem "+" nem espaços
+whatsappExibicao: "+1 (661) 541-3954",       // como aparece escrito no painel
 mensagemInicial: "Olá! Vim pelo site…"     // texto já preenchido no WhatsApp
 ```
 

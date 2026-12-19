@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   if (window.__waOnly) return; window.__waOnly = 1;
-  var CFG = {"lang": "pt", "prices": {"p": {"Bronze": 39.99, "Gold": 49.99, "Platinum": 59.99, "Exclusive": 84.99}, "m": 0.9}, "noCardPrice": 1, "extra": "[data-buy]", "num": "447412836986"};
+  var CFG = {"lang": "pt", "prices": {"p": {"Bronze": 39.99, "Gold": 49.99, "Platinum": 59.99, "Exclusive": 84.99}, "m": 0.9}, "noCardPrice": 1, "extra": "[data-buy]", "num": "16615413954"};
   var NUM = String(CFG.num || "");
   var CK = CFG.ck ? new RegExp(CFG.ck, "i") : /(^|\/)(checkout|bestellung|bestellen|pedido|commande|order)(\/|\?|#|$|\/?index\.html)/i;
   var PRICE = /([\u20ac\u00a3$]\s?\d+([.,]\d{1,2})?|\d+([.,]\d{1,2})?\s?(\u20ac|\u00a3|\$|eur|usd|gbp|tl|\u20ba|r\$))/i;
